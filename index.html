@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>I'm Sorry ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe0e9, #fff5f7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 25px;
+            max-width: 400px;
+            width: 85%;
+            box-shadow: 0 10px 30px #d98ca555;
+        }
+
+        h1 {
+            color: #e75480;
+            font-size: 35px;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .heart {
+            font-size: 65px;
+            margin: 15px;
+        }
+
+        button {
+            background: #e75480;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #d63e6c;
+        }
+
+        #message {
+            display: none;
+            color: #e75480;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="heart">❤️</div>
+
+        <h1>I'm Sorry!</h1>
+
+        <p>
+            I know I made a mistake.
+            I never wanted to hurt you, I just looking out for u but said it in a bad way😓
+            I genuinely feel sorry for what happened.
+        </p>
+
+        <p>
+            In these days i realised u r really 
+          important for ME.
+        </p>
+
+        <button onclick="showMessage()">
+            Read One More Thing 💌
+        </button>
+
+        <div id="message">
+            I'm truly sorry. ❤️
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+</body>
+</html>
